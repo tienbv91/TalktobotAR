@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/cap-media-sceneview" />
+            <option value="$PROJECT_DIR$/core-android-util" />
+            <option value="$PROJECT_DIR$/core-assets" />
+            <option value="$PROJECT_DIR$/core-contracts" />
+            <option value="$PROJECT_DIR$/core-data" />
+            <option value="$PROJECT_DIR$/core-designsystem" />
+            <option value="$PROJECT_DIR$/core-lang" />
+            <option value="$PROJECT_DIR$/core-model" />
+            <option value="$PROJECT_DIR$/core-realtime" />
+            <option value="$PROJECT_DIR$/core-ui-permissions" />
+            <option value="$PROJECT_DIR$/core-ui-toolbar" />
+            <option value="$PROJECT_DIR$/core-util" />
+            <option value="$PROJECT_DIR$/feature-api" />
+            <option value="$PROJECT_DIR$/feature-chat" />
+            <option value="$PROJECT_DIR$/feature-home-impl" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

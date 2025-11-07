@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tag_bubble_start" type="id"/>
+    <item name="tag_bubble_stop" type="id"/>
+    <item name="tag_swap_model" type="id"/>
+</resources>
